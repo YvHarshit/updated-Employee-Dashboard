@@ -1,0 +1,72 @@
+[
+  {
+    "Eid": "1",
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@hotmail.com",
+    "phone": "9876543210",
+    "department": "TechNova"
+  },
+  {
+    "Eid": "2",
+    "name": "Priya Verma",
+    "email": "priya.verma@gmail.com",
+    "phone": "9876543211",
+    "department": "Infosys"
+  },
+  {
+    "Eid": "3",
+    "name": "Amit Singh",
+    "email": "amit.singh@yahoo.com",
+    "phone": "9876543212",
+    "department": "TCS"
+  },
+  {
+    "Eid": "4",
+    "name": "Neha Gupta",
+    "email": "neha.gupta@hotmail.com",
+    "phone": "9876543213",
+    "department": "Wipro"
+  },
+  {
+    "Eid": "5",
+    "name": "Arjun Patel",
+    "email": "arjun.patel@outlook.com",
+    "phone": "9876543214",
+    "department": "Accenture"
+  },
+  {
+    "Eid": "6",
+    "name": "Sneha Reddy",
+    "email": "sneha.reddy@outlook.com",
+    "phone": "9876543215",
+    "department": "Cognizant"
+  },
+  {
+    "Eid": "7",
+    "name": "Vikram Kumar",
+    "email": "vikram.kumar@yahoo.com",
+    "phone": "9876543216",
+    "department": "Capgemini"
+  },
+  {
+    "Eid": "8",
+    "name": "Ananya Joshi",
+    "email": "ananya.joshi@outlook.com",
+    "phone": "9876543217",
+    "department": "HCL"
+  },
+  {
+    "Eid": "9",
+    "name": "Rohit Mehta",
+    "email": "rohit.mehta@gmail.com",
+    "phone": "9876543218",
+    "department": "Deloitte"
+  },
+  {
+    "Eid": "10",
+    "name": "Kavya Nair",
+    "email": "kavya.nair@outlook.com",
+    "phone": "9876543219",
+    "department": "IBM"
+  }
+]

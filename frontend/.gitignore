@@ -1,0 +1,12 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+.env
+
+
+node_modules
+dist
+dist-ssr
+*.local
+
